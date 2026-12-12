@@ -11,11 +11,22 @@ device without extra passwords or tokens.
 
 ## Screenshots
 
-> _Screenshots coming soon._
->
-> <!-- Add images to docs/screenshots/ and link them here, e.g.
-> ![Plant list](docs/screenshots/plant-list.png)
-> ![Plant editor](docs/screenshots/plant-editor.png) -->
+_Shown with demo plants and sample sensor readings._
+
+![Plant list, light theme](docs/screenshots/plant-list-light.png)
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/phone-list.png" alt="Plant list on a phone"/></td>
+    <td width="50%"><img src="docs/screenshots/phone-ai-identify.png" alt="AI plant identification in the plant editor"/></td>
+  </tr>
+  <tr>
+    <td align="center">On a phone</td>
+    <td align="center">Identify with AI</td>
+  </tr>
+</table>
+
+![Plant list, dark theme](docs/screenshots/plant-list-dark.png)
 
 ## Features
 
