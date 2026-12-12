@@ -1,0 +1,26 @@
+{
+  "name": "Plant Diary",
+  "description": "Plant Diary app - plant list, photos, moisture sensors and AI plant ID, served behind the Home Assistant login.",
+  "version": "2.3.1",
+  "url": "https://github.com/Tammo32/plant-diary",
+  "slug": "plant_diary",
+  "init": false,
+  "arch": ["aarch64", "amd64", "armhf", "armv7", "i386"],
+  "startup": "application",
+  "boot": "auto",
+  "ingress": true,
+  "ingress_port": 8765,
+  "panel_icon": "mdi:flower",
+  "panel_title": "Plant Diary",
+  "panel_admin": false,
+  "homeassistant_api": true,
+  "options": {
+    "anthropic_api_key": "",
+    "ai_model": "claude-sonnet-5-5"
+  },
+  "schema": {
+    "anthropic_api_key": "password?",
+    "ai_model": "str"
+  },
+  "map": ["data:rw"]
+}

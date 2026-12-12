@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Build scratch (src/build.py writes app.js and index.html into the app folder,
+# which ARE committed because the Dockerfile copies them)
+build_app.tsx
+build_app.js
+node_modules/
+
+# Assets fetched at image build time
+plant_diary/static/
+
+# Local data and secrets - never commit these
+data/
+options.json
+plants.json
+photos/
+*.jpg
+*.jpeg
+*.png
+!docs/screenshots/*.png
+.env
+.env.*
+secrets.yaml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

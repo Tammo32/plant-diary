@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Plant Diary 🌿</title>
+<script>
+  // Set the theme before anything draws, so there's no white flash in dark mode
+  (function () {
+    var m = "auto";
+    try { m = localStorage.getItem("plantdiary_theme") || "auto"; } catch (e) {}
+    var dark = m === "dark" || (m === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+<link rel="stylesheet" href="static/fonts.css?v=2.3.1"/>
+<style>
+  :root { --p0:#c0adb5;--p1:#b0a0a8;--p2:#f3ecf0;--p3:#fff;--p4:#e8a89c44;--p5:#0000000a;--p6:#d4a0b522;--p7:#e8a89c55;--p8:#fce4ec;--p9:#fff0f5;--p10:#e8a89c;--p11:#fff;--p12:#2d1f27;--p13:#c06060;--p14:#9a7080;--p15:#fef0f0;--p16:#fff5f8;--p17:#f3c8c8;--p18:#f3c8d8;--p19:#c8a0b4;--p20:#dcc0cc;--p21:#9a8a90;--p22:#c8b8c0;--p23:#fdf0f5;--p24:#d4789a;--p25:#f9d8e8;--p26:#c8b0bc;--p27:#f0c0d0;--p28:#f06292;--p29:#fff0f6;--p30:#f3c0d8;--p31:#c2185b;--p32:#c0a0b8;--p33:#eef6f1;--p34:#3a7a5a;--p35:#2d1f2788;--p36:#2d1f2730;--p37:#fff8;--p38:#9a7a88;--p39:#9a8090;--p40:#2d1f27cc;--p41:#140e11;--p42:#e8c0d0;--p43:#e91e63;--p44:#e91e6344;--p45:#f0e0e8;--p46:#e8c0d0;--p47:#0005;--p48:#d0b0c0;--p49:#c0a8b8;--p50:#c0a0b0;--p51:#7a4a5a;--p52:#b08090;--p53:#edd8e4;--p54:#c8a0b0;--p55:#d4a0b515;--p56:#81b59a;--p57:#e8a89c;--p58:#e91e6340;--p59:#9a6060;--p60:#c8a8b8;
+    --body-bg: linear-gradient(160deg,#FFF5F8 0%,#FAFAFA 60%,#F8F0F4 100%);
+    --scroll-track: #F3ECF0; --scroll-thumb: #E8C0D0; color-scheme: light; }
+  :root[data-theme="dark"] { --p0:#bda9b1;--p1:#b3a3ab;--p2:#231c20;--p3:#171717;--p4:#e8a89c44;--p5:#0000000a;--p6:#47333b22;--p7:#e8a89c55;--p8:#2a141b;--p9:#270f17;--p10:#e8a89c;--p11:#ffffff;--p12:#eeeced;--p13:#c87373;--p14:#a98693;--p15:#261111;--p16:#250e15;--p17:#351d1d;--p18:#351d26;--p19:#c69db1;--p20:#d2aebd;--p21:#a6989d;--p22:#c1afb8;--p23:#251219;--p24:#d883a2;--p25:#2f1823;--p26:#c3a9b6;--p27:#392028;--p28:#f06292;--p29:#270f19;--p30:#391e2b;--p31:#ed6ea0;--p32:#bf9fb7;--p33:#1a221d;--p34:#53ad80;--p35:#2d1f2788;--p36:#2d1f2730;--p37:#17171788;--p38:#a88d99;--p39:#a7919f;--p40:#2d1f27cc;--p41:#140e11;--p42:#dfa7bd;--p43:#e91e63;--p44:#e91e6344;--p45:#291e24;--p46:#38252d;--p47:#00000055;--p48:#caa6b8;--p49:#bea5b6;--p50:#bf9faf;--p51:#a2667a;--p52:#b88c9b;--p53:#2d2028;--p54:#c69dad;--p55:#47333b15;--p56:#8cbba3;--p57:#e59b8e;--p58:#e91e6340;--p59:#ac7a7a;--p60:#c5a3b4;
+    --body-bg: linear-gradient(160deg,#1C1418 0%,#141012 60%,#1A1216 100%);
+    --scroll-track: #1F171B; --scroll-thumb: #4A2E3B; color-scheme: dark; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', 'Helvetica Neue', sans-serif; background: var(--body-bg); min-height: 100vh; }
+  input, textarea, select { font-family: inherit; }
+  ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: var(--scroll-track); } ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 99px; }
+  .plant-card { transition: transform 0.2s ease; } .plant-card:hover { transform: translateY(-3px); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="static/react.production.min.js"></script>
+<script src="static/react-dom.production.min.js"></script>
+<script src="static/app.js?v=2.3.1"></script>
+</body>
+</html>

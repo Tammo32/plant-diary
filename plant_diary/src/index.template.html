@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Plant Diary 🌿</title>
+<script>
+  // Set the theme before anything draws, so there's no white flash in dark mode
+  (function () {
+    var m = "auto";
+    try { m = localStorage.getItem("plantdiary_theme") || "auto"; } catch (e) {}
+    var dark = m === "dark" || (m === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+<link rel="stylesheet" href="static/fonts.css?v=__VERSION__"/>
+<style>
+  :root { /*LIGHT_VARS*/
+    --body-bg: linear-gradient(160deg,#FFF5F8 0%,#FAFAFA 60%,#F8F0F4 100%);
+    --scroll-track: #F3ECF0; --scroll-thumb: #E8C0D0; color-scheme: light; }
+  :root[data-theme="dark"] { /*DARK_VARS*/
+    --body-bg: linear-gradient(160deg,#1C1418 0%,#141012 60%,#1A1216 100%);
+    --scroll-track: #1F171B; --scroll-thumb: #4A2E3B; color-scheme: dark; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', 'Helvetica Neue', sans-serif; background: var(--body-bg); min-height: 100vh; }
+  input, textarea, select { font-family: inherit; }
+  ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: var(--scroll-track); } ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 99px; }
+  .plant-card { transition: transform 0.2s ease; } .plant-card:hover { transform: translateY(-3px); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="static/react.production.min.js"></script>
+<script src="static/react-dom.production.min.js"></script>
+<script src="static/app.js?v=__VERSION__"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+configuration:
+  anthropic_api_key:
+    name: Anthropic API key
+    description: >-
+      Optional. Your own key from console.anthropic.com, used for AI plant
+      identification. Leave blank to use Plant Diary without AI.
+  ai_model:
+    name: AI model
+    description: >-
+      The Claude model used for plant identification, for example
+      claude-sonnet-5-5.
